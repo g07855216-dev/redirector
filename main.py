@@ -5,7 +5,6 @@ from flask_cors import CORS
 from dotenv import load_dotenv
 import os, time
 from urllib.parse import quote
-from models import Logs, Variables
 import requests
 import user_agents
 import threading
