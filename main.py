@@ -3,7 +3,6 @@ from flask_cors import CORS
 from flask import render_template, send_from_directory, redirect, Response
 from flask_cors import CORS
 from dotenv import load_dotenv
-from tg import _send_telegram_message
 import os, time
 from urllib.parse import quote
 from models import Logs, Variables
